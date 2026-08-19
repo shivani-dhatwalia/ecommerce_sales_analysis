@@ -115,8 +115,7 @@ The analysis included:
 \### Monthly Revenue Trend
 
 
-
-!\[Monthly Revenue Trend](images/monthly\_revenue\_trend.png)
+![Monthly Revenue Trend](images/monthly_revenue_trend.png)
 
 
 
@@ -124,7 +123,8 @@ The analysis included:
 
 
 
-!\[Monthly Profit Trend](images/monthly\_profit\_trend.png)
+
+![Monthly Profit Trend](images/monthly_profit_trend.png)
 
 
 
@@ -132,7 +132,8 @@ The analysis included:
 
 
 
-!\[Profit Margin by Category](images/profit\_margin\_by\_category.png)
+![Profit Margin by Category](images/profit_margin_by_category.png)
+
 
 
 
@@ -140,7 +141,8 @@ The analysis included:
 
 
 
-!\[Revenue \& Profit by Region](images/revenue\_profit\_by\_region.png)
+
+![Revenue & Profit by Region](images/revenue_profit_by_region.png)
 
 **SQL Analysis**
 
@@ -201,8 +203,7 @@ The Power BI dashboard includes:
 \* Return Rate by Category
 
 
-
-!\[Dashboard](Dashboard/Dashboard\_Screenshot.png)
+![Dashboard](Dashboard/Dashboard_Screenshot.png)
 
 
 
