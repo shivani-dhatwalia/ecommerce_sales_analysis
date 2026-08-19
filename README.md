@@ -188,7 +188,7 @@ The Power BI dashboard includes:
 
 
 
-!\[E-Commerce Sales Dashboard](Dashboard/Dashboard\_Screenshot.png)
+!\[E-Commerce Sales Dashboard](./Dashboard/Dashboard\_Screenshot.png)
 
 
 
