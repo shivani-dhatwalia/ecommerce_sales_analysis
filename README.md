@@ -112,15 +112,7 @@ The analysis included:
 
 
 
-\### Monthly Revenue Trend
-
-
-
 !\[Monthly Revenue Trend](./images/monthly\_revenue\_trend.png)
-
-
-
-\### Monthly Profit Trend
 
 
 
@@ -128,15 +120,7 @@ The analysis included:
 
 
 
-\### Profit Margin by Category
-
-
-
 !\[Profit Margin by Category](./images/profit\_margin\_by\_category.png)
-
-
-
-\### Revenue \& Profit by Region
 
 
 
