@@ -252,53 +252,85 @@ Product-level performance
 
 
 
-**Project Structure**
+**## Project Structure**
 
 
 
-Ecommerce Sales Data/
+ecommerce\_sales\_analysis/
 
 │
 
-├── data/
+├── Data/
 
-│   ├── ecommerce\_sales\_34500.csv
+│   ├── Raw\_ecommerce\_sales\_34500.csv
 
 │   └── ecommerce\_sales\_cleaned.csv
 
 │
 
-├── python/
+├── Python/
 
-│   ├── 01\_data\_understanding/
+│   ├── Data Understanding/
 
-│   ├── 02\_data\_cleaning/
+│   │   └── data\_understanding.ipynb
 
-│   ├── 03\_exploratory\_analysis/
+│   ├── Data cleaning/
 
-│   └── 04\_data\_visualization/
+│   │   └── data\_cleaning.ipynb
+
+│   ├── Exploratory Analysis/
+
+│   │   └── exploratory\_analysis.ipynb
+
+│   └── Data Visualization/
+
+│       └── Data\_visualization.ipynb
 
 │
 
-├── sql/
+├── SQL/
 
-│   ├── 01\_overall\_kpis/
+│   ├── overall kpis/
 
-│   ├── 02\_category\_analysis/
+│   │   └── KPI's.sql
 
-│   ├── 03\_regional\_analysis/
+│   ├── Category\_analysis/
 
-│   ├── 04\_time\_analysis/
+│   │   └── category analysis.sql
 
-│   ├── 05\_product\_analysis/
+│   ├── Regional\_analysis/
 
-│   └── 06\_payment\_analysis/
+│   │   └── regional analysis.sql
+
+│   ├── Time\_analysis/
+
+│   │   └── Time analysis.sql
+
+│   ├── Product\_analysis/
+
+│   │   └── product analysis.sql
+
+│   └── Payment\_analysis/
+
+│       └── payment analysis.sql
 
 │
 
 ├── Dashboard/
 
 │   └── Dashboard\_Screenshot.png
+
+│
+
+├── images/
+
+│   ├── monthly\_revenue\_trend.png
+
+│   ├── monthly\_profit\_trend.png
+
+│   ├── profit\_margin\_by\_category.png
+
+│   └── revenue\_profit\_by\_region.png
 
 │
 
