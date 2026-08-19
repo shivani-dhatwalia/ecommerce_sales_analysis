@@ -112,35 +112,35 @@ The analysis included:
 
 
 
-\#### Monthly Revenue Trend
+\### Monthly Revenue Trend
 
 
 
-!\[Monthly Revenue Trend](images/monthly\_revenue\_trend.png)
+!\[Monthly Revenue Trend](./images/monthly\_revenue\_trend.png)
 
 
 
-\#### Monthly Profit Trend
+\### Monthly Profit Trend
 
 
 
-!\[Monthly Profit Trend](images/monthly\_profit\_trend.png)
+!\[Monthly Profit Trend](./images/monthly\_profit\_trend.png)
 
 
 
-\#### Profit Margin by Category
+\### Profit Margin by Category
 
 
 
-!\[Profit Margin by Category](images/profit\_margin\_by\_category.png)
+!\[Profit Margin by Category](./images/profit\_margin\_by\_category.png)
 
 
 
-\#### Revenue \& Profit by Region
+\### Revenue \& Profit by Region
 
 
 
-!\[Revenue and Profit by Region](images/revenue\_profit\_by\_region.png)
+!\[Revenue \& Profit by Region](./images/revenue\_profit\_by\_region.png)
 
 
 
