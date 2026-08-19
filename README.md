@@ -112,21 +112,35 @@ The analysis included:
 
 
 
-!\[Monthly Revenue Trend](./images/monthly\_revenue\_trend.png)
+\### Monthly Revenue Trend
 
 
 
-!\[Monthly Profit Trend](./images/monthly\_profit\_trend.png)
+!\[Monthly Revenue Trend](images/monthly\_revenue\_trend.png)
 
 
 
-!\[Profit Margin by Category](./images/profit\_margin\_by\_category.png)
+\### Monthly Profit Trend
 
 
 
-!\[Revenue \& Profit by Region](./images/revenue\_profit\_by\_region.png)
+!\[Monthly Profit Trend](images/monthly\_profit\_trend.png)
 
 
+
+\### Profit Margin by Category
+
+
+
+!\[Profit Margin by Category](images/profit\_margin\_by\_category.png)
+
+
+
+\### Revenue \& Profit by Region
+
+
+
+!\[Revenue \& Profit by Region](images/revenue\_profit\_by\_region.png)
 
 **SQL Analysis**
 
@@ -188,7 +202,7 @@ The Power BI dashboard includes:
 
 
 
-!\[E-Commerce Sales Dashboard](./Dashboard/Dashboard\_Screenshot.png)
+!\[Dashboard](Dashboard/Dashboard\_Screenshot.png)
 
 
 
